@@ -10,7 +10,7 @@
 
 <div align="center">
 
-## Madhava R
+# Madhava R
 
 Penetration Tester · Offensive Security Analyst · Founder @ [pentestnotes.tech](https://pentestnotes.tech)
 
