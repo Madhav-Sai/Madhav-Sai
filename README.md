@@ -1,7 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=0" width="0"/>
 
-<!-- HERO BANNER -->
 <picture>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=14&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+penetration_tester+%7C+offensive_security_analyst;%24+locate+vulnerabilities+--target+web%2C+AD%2C+network;%24+cat+%2Fetc%2Fpasswd+%23+just+kidding...+maybe" alt="Typing SVG" />
 </picture>
@@ -14,18 +12,18 @@
 
 # `Madhava R`
 
-**Penetration Tester · Offensive Security Analyst · Founder @ [pentestnotes.tech](https://pentestnotes.tech)**
+Penetration Tester · Offensive Security Analyst · Founder @ [pentestnotes.tech](https://pentestnotes.tech)
 
 *Building offensive security skillsets through practical exploitation, network and Active Directory assessments, and real-world reporting workflows.*
 
 <br/>
 
-![Web AppSec](https://img.shields.io/badge/Web_AppSec-0d1117?style=for-the-badge&color=0d1117&labelColor=0d1117&logo=owasp&logoColor=3fb950&label=●%20Web%20AppSec)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0d1117?style=for-the-badge&color=0d1117&labelColor=0d1117&logo=microsoft&logoColor=58a6ff&label=●%20Active%20Directory)
-![Network Pentesting](https://img.shields.io/badge/Network_Pentesting-0d1117?style=for-the-badge&color=0d1117&labelColor=0d1117&logo=wireshark&logoColor=3fb950&label=●%20Network%20Pentesting)
-![HTB](https://img.shields.io/badge/HTB-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
-![Hyderabad](https://img.shields.io/badge/📍_Hyderabad,_India-f78166?style=for-the-badge&color=2d1a14&labelColor=2d1a14&logoColor=f78166)
+![Web AppSec](https://img.shields.io/badge/●%20Web_AppSec-0d1117?style=for-the-badge&logo=owasp&logoColor=3fb950&labelColor=0d1117&color=0d1117)
+![Active Directory](https://img.shields.io/badge/●%20Active_Directory-0d1117?style=for-the-badge&logo=microsoft&logoColor=58a6ff&labelColor=0d1117&color=0d1117)
+![Network Pentesting](https://img.shields.io/badge/●%20Network_Pentesting-0d1117?style=for-the-badge&logo=wireshark&logoColor=3fb950&labelColor=0d1117&color=0d1117)
+[![HTB](https://img.shields.io/badge/HTB-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/844410)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Madhavsai)
+![Hyderabad](https://img.shields.io/badge/📍_Hyderabad,_India-2d1a14?style=for-the-badge&labelColor=2d1a14&color=2d1a14)
 
 </div>
 
@@ -33,27 +31,24 @@
 
 <div align="center">
 
-<!-- STAT CARDS ROW -->
-<table border="0" cellspacing="0" cellpadding="0">
+<table border="0" cellspacing="12" cellpadding="12">
 <tr>
 <td align="center" width="33%">
-<img src="https://img.shields.io/badge/5-CERTIFICATIONS-0d1117?style=for-the-badge&labelColor=161b22&color=161b22" height="20"/><br/>
-<img src="https://img.shields.io/badge/%205%20-3fb950?style=flat-square&labelColor=161b22&color=161b22" width="160" height="50"/>
 
-### `5`
-###### certifications
+`5`
+certifications
 
 </td>
 <td align="center" width="33%">
 
-### `HTB`
-###### active player
+`HTB`
+active player
 
 </td>
 <td align="center" width="33%">
 
-### `VAPT`
-###### professional
+`VAPT`
+professional
 
 </td>
 </tr>
@@ -66,11 +61,11 @@
 ## `$ cat certifications.txt`
 
 <table>
-<tr><td>🟢</td><td><b>CEH Master</b></td><td align="right"><code>EC-Council</code></td></tr>
-<tr><td>🟢</td><td><b>eJPTv2</b></td><td align="right"><code>eLearnSecurity</code></td></tr>
-<tr><td>🟢</td><td><b>CAPT</b></td><td align="right"><code>Practical Networking</code></td></tr>
-<tr><td>🟢</td><td><b>CRTA</b></td><td align="right"><code>Cyber Warfare Labs</code></td></tr>
-<tr><td>🟢</td><td><b>PT1</b></td><td align="right"><code>TryHackMe</code></td></tr>
+<tr><td>🟢</td><td>CEH Master</td><td align="right"><code>EC-Council</code></td></tr>
+<tr><td>🟢</td><td>eJPTv2</td><td align="right"><code>eLearnSecurity</code></td></tr>
+<tr><td>🟢</td><td>CAPT</td><td align="right"><code>Practical Networking</code></td></tr>
+<tr><td>🟢</td><td>CRTA</td><td align="right"><code>Cyber Warfare Labs</code></td></tr>
+<tr><td>🟢</td><td>PT1</td><td align="right"><code>TryHackMe</code></td></tr>
 </table>
 
 ---
@@ -91,21 +86,13 @@
 ![Nikto](https://img.shields.io/badge/Nikto-555?style=flat-square&logo=gnubash&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 
-**Focus areas:**
-
-| Domain | Depth |
-|---|---|
-| `Web Application` | `████████████████████░░` 90% |
-| `Active Directory` | `████████████████████░░░` 80% |
-| `Network` | `███████████████████░░░░` 75% |
-
 ---
 
 ## `$ git stats`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Madhav-Sai&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&ring_color=3fb950" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Madhav-Sai&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhav-Sai&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=6" height="165"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Madhav-Sai&theme=github-dark-blue&hide_border=true&background=0d1117&ring=3fb950&fire=f78166&currStreakLabel=3fb950&sideLabels=c9d1d9&dates=8b949e" width="680"/>
@@ -156,7 +143,7 @@
 penetration_testing_engagements && security_consulting && offensive_security_training
 ```
 
-**[→ pentestnotes.tech](https://pentestnotes.tech)** · **[→ get in touch](mailto:madhav@pentestnotes.tech)**
+[→ pentestnotes.tech](https://pentestnotes.tech) · [→ get in touch](mailto:madhav@pentestnotes.tech)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Madhav-Sai&style=flat-square&color=3fb950&label=profile+views)
 
