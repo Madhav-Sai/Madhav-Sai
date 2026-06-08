@@ -10,7 +10,7 @@
 
 <div align="center">
 
-# `Madhava R`
+## Madhava R
 
 Penetration Tester · Offensive Security Analyst · Founder @ [pentestnotes.tech](https://pentestnotes.tech)
 
@@ -34,22 +34,13 @@ Penetration Tester · Offensive Security Analyst · Founder @ [pentestnotes.tech
 <table border="0" cellspacing="12" cellpadding="12">
 <tr>
 <td align="center" width="33%">
-
-`5`
-certifications
-
+5<br/>certifications
 </td>
 <td align="center" width="33%">
-
-`HTB`
-active player
-
+HTB<br/>active player
 </td>
 <td align="center" width="33%">
-
-`VAPT`
-professional
-
+VAPT<br/>professional
 </td>
 </tr>
 </table>
@@ -58,7 +49,7 @@ professional
 
 ---
 
-## `$ cat certifications.txt`
+## $ cat certifications.txt
 
 <table>
 <tr><td>🟢</td><td>CEH Master</td><td align="right"><code>EC-Council</code></td></tr>
@@ -70,7 +61,7 @@ professional
 
 ---
 
-## `$ ls tools/`
+## $ ls tools/
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
@@ -88,7 +79,7 @@ professional
 
 ---
 
-## `$ git stats`
+## $ git stats
 
 <div align="center">
 
@@ -101,27 +92,27 @@ professional
 
 ---
 
-## `$ cat trophies.log`
+## $ cat trophies.log
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Madhav-Sai&theme=gitdimmed&no-frame=true&no-bg=true&margin-w=6&column=7)
+<img src="https://github-profile-trophy.vercel.app/?username=Madhav-Sai&theme=gitdimmed&no-frame=true&no-bg=true&margin-w=6&column=7" />
 
 </div>
 
 ---
 
-## `$ tail -f activity.log`
+## $ tail -f activity.log
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Madhav-Sai&theme=react-dark&hide_border=true&area=true&area_color=3fb950&color=3fb950&line=3fb950&point=58a6ff&bg_color=0d1117)](https://github.com/Madhav-Sai)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Madhav-Sai&theme=react-dark&hide_border=true&area=true&area_color=3fb950&color=3fb950&line=3fb950&point=58a6ff&bg_color=0d1117" />
 
 </div>
 
 ---
 
-## `$ nmap -sV --profiles`
+## $ nmap -sV --profiles
 
 <div align="center">
 
