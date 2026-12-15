@@ -12,7 +12,7 @@
 
 ## Madhava R
 
-Penetration Tester · Offensive Security Analyst · Founder @ [pentestnotes.tech](https://pentestnotes.tech)
+Penetration Tester · Offensive Security Analyst · Founder @ [pentestnotes.com](https://pentestnotes.com)
 
 *Building offensive security skillsets through practical exploitation, network and Active Directory assessments, and real-world reporting workflows.*
 
@@ -121,7 +121,7 @@ VAPT<br/>professional
 [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-%23844410-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/844410)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Madhavsai-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Madhavsai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Madhava_Rao-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madhava-rao-runku-437662170/)
-[![Blog](https://img.shields.io/badge/pentestnotes.tech-3fb950?style=for-the-badge&logo=rss&logoColor=black)](https://pentestnotes.tech)
+[![Blog](https://img.shields.io/badge/pentestnotes.com-3fb950?style=for-the-badge&logo=rss&logoColor=black)](https://pentestnotes.com)
 [![Email](https://img.shields.io/badge/hire_me-madhav@pentestnotes.tech-f78166?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhav@pentestnotes.tech)
 
 </div>
@@ -135,7 +135,7 @@ VAPT<br/>professional
 penetration_testing_engagements && security_consulting && offensive_security_training
 ```
 
-[→ pentestnotes.tech](https://pentestnotes.tech) · [→ get in touch](mailto:madhav@pentestnotes.tech)
+[→ pentestnotes.com](https://pentestnotes.com) · [→ get in touch](mailto:madhav@pentestnotes.tech)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Madhav-Sai&style=flat-square&color=3fb950&label=profile+views)
 
