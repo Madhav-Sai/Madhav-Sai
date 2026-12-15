@@ -122,7 +122,7 @@ VAPT<br/>professional
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Madhavsai-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Madhavsai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Madhava_Rao-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madhava-rao-runku-437662170/)
 [![Blog](https://img.shields.io/badge/pentestnotes.com-3fb950?style=for-the-badge&logo=rss&logoColor=black)](https://pentestnotes.com)
-[![Email](https://img.shields.io/badge/hire_me-madhav@pentestnotes.tech-f78166?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhav@pentestnotes.tech)
+[![Email](https://img.shields.io/badge/hire_me-madhav@pentestnotes.com-f78166?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhav@pentestnotes.com)
 
 </div>
 
@@ -135,7 +135,7 @@ VAPT<br/>professional
 penetration_testing_engagements && security_consulting && offensive_security_training
 ```
 
-[→ pentestnotes.com](https://pentestnotes.com) · [→ get in touch](mailto:madhav@pentestnotes.tech)
+[→ pentestnotes.com](https://pentestnotes.com) · [→ get in touch](mailto:madhav@pentestnotes.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Madhav-Sai&style=flat-square&color=3fb950&label=profile+views)
 
