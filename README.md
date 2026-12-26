@@ -1,142 +1,39 @@
-<div align="center">
+# Madhava Rao Runku
 
-<picture>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=14&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+penetration_tester+%7C+offensive_security_analyst;%24+locate+vulnerabilities+--target+web%2C+AD%2C+network;%24+cat+%2Fetc%2Fpasswd+%23+just+kidding...+maybe" alt="Typing SVG" />
-</picture>
+**Penetration Tester in Hyderabad, India.** Network, Active Directory, web and API security. CPTS certified.
 
-</div>
+I test enterprise networks and applications, and I build tools that make that work faster. I also write up labs and techniques at [pentestnotes.com](https://pentestnotes.com).
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/madhava-rao-runku-437662170/) [![PentestNotes](https://img.shields.io/badge/pentestnotes.com-101418?style=flat-square)](https://pentestnotes.com) [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-101418?style=flat-square&logo=hackthebox&logoColor=9FEF00)](https://app.hackthebox.com/users/844410) [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme)](https://tryhackme.com/p/Madhavsai) [![Email](https://img.shields.io/badge/Email-555555?style=flat-square)](mailto:madhav@pentestnotes.com)
 
-<div align="center">
+## Projects
 
-## Madhava R
+| Project | What it does |
+| --- | --- |
+| [VulnVault](https://vault.pentestnotes.com) | VAPT reporting platform. Builds Word reports from Nessus and Excel imports, with 160+ public findings, CVSS scoring and live CISA KEV data. |
+| [ScanRunner](https://github.com/Madhav-Sai/scanrunner) | Runs Nmap and NetExec across large networks, with resumable scans, target tracking and audit logs. |
+| [PingMe](https://github.com/Madhav-Sai/PingMe) | Fast host discovery. Plugs into ScanRunner so only live hosts get scanned. |
+| [PentestNotes](https://pentestnotes.com) | Lab write-ups on Active Directory, web, cloud and privilege escalation. |
 
-Penetration Tester · Offensive Security Analyst · Founder @ [pentestnotes.com](https://pentestnotes.com)
+## What I work on
 
-*Building offensive security skillsets through practical exploitation, network and Active Directory assessments, and real-world reporting workflows.*
+| Area | Techniques and tools |
+| --- | --- |
+| Network | Internal and external testing, pivoting, lateral movement. Nmap, Nessus, NetExec, Ligolo-ng |
+| Active Directory | SMB relay, Kerberoasting, AS-REP Roasting, ACL abuse, AD CS. BloodHound, Impacket, Certipy |
+| Web and API | IDOR, SQL injection, XSS, broken authentication. Burp Suite, ffuf, sqlmap |
+| Scripting | Python, Bash |
 
-<br/>
+## Certifications
 
-![Web AppSec](https://img.shields.io/badge/●%20Web_AppSec-0d1117?style=for-the-badge&logo=owasp&logoColor=3fb950&labelColor=0d1117&color=0d1117)
-![Active Directory](https://img.shields.io/badge/●%20Active_Directory-0d1117?style=for-the-badge&logo=microsoft&logoColor=58a6ff&labelColor=0d1117&color=0d1117)
-![Network Pentesting](https://img.shields.io/badge/●%20Network_Pentesting-0d1117?style=for-the-badge&logo=wireshark&logoColor=3fb950&labelColor=0d1117&color=0d1117)
-[![HTB](https://img.shields.io/badge/HTB-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/844410)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Madhavsai)
-![Hyderabad](https://img.shields.io/badge/📍_Hyderabad,_India-2d1a14?style=for-the-badge&labelColor=2d1a14&color=2d1a14)
+| Certification | Issuer |
+| --- | --- |
+| Certified Penetration Testing Specialist (CPTS) | Hack The Box |
+| Certified Ethical Hacker (Master) | EC-Council |
+| Certified Red Team Analyst (CRTA) | CyberWarFare Labs |
+| [Certified Associate Penetration Tester (CAPT)](https://hackviser.com/verify?id=HV-CAPT-E1B9UKEM) | Hackviser |
+| APIsec Certified Practitioner (ACP) | APIsec University |
+| Junior Penetration Tester (PT1) | TryHackMe |
+| Junior Penetration Tester (eJPT), 2023 | INE Security |
 
-</div>
-
----
-
-<div align="center">
-
-<table border="0" cellspacing="12" cellpadding="12">
-<tr>
-<td align="center" width="33%">
-5<br/>certifications
-</td>
-<td align="center" width="33%">
-HTB<br/>active player
-</td>
-<td align="center" width="33%">
-VAPT<br/>professional
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-## $ cat certifications.txt
-
-<table>
-<tr><td>🟢</td><td>CEH Master</td><td align="right"><code>EC-Council</code></td></tr>
-<tr><td>🟢</td><td>eJPTv2</td><td align="right"><code>eLearnSecurity</code></td></tr>
-<tr><td>🟢</td><td>CAPT</td><td align="right"><code>Practical Networking</code></td></tr>
-<tr><td>🟢</td><td>CRTA</td><td align="right"><code>Cyber Warfare Labs</code></td></tr>
-<tr><td>🟢</td><td>PT1</td><td align="right"><code>TryHackMe</code></td></tr>
-</table>
-
----
-
-## $ ls tools/
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004170?style=flat-square&logo=nmap&logoColor=white)
-![BloodHound](https://img.shields.io/badge/BloodHound-CC0000?style=flat-square&logo=datadog&logoColor=white)
-![Impacket](https://img.shields.io/badge/Impacket-555?style=flat-square&logo=python&logoColor=white)
-![CrackMapExec](https://img.shields.io/badge/CrackMapExec-8B0000?style=flat-square&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Gobuster](https://img.shields.io/badge/Gobuster-4EAA25?style=flat-square&logo=go&logoColor=white)
-![Nikto](https://img.shields.io/badge/Nikto-555?style=flat-square&logo=gnubash&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-
----
-
-## $ git stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Madhav-Sai&theme=dark&hide_border=true&background=0d1117&ring=3fb950&fire=f78166&currStreakLabel=3fb950&sideLabels=c9d1d9&dates=8b949e&stroke=3fb950" width="680" alt="GitHub Streak"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Madhav-Sai&theme=github_dark" height="165" alt="Stats"/>
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Madhav-Sai&theme=github_dark" height="165" alt="Top Languages"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Madhav-Sai&theme=github_dark&utcOffset=5.5" width="440" alt="Productive Time"/>
-
-</div>
-
----
-
-## $ tail -f activity.log
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Madhav-Sai&theme=react-dark&hide_border=true&area=true&area_color=3fb950&color=3fb950&line=3fb950&point=58a6ff&bg_color=0d1117" alt="Activity Graph"/>
-
-</div>
-
----
-
-## $ nmap -sV --profiles
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Madhav--Sai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Madhav-Sai)
-[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-%23844410-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/844410)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Madhavsai-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Madhavsai)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Madhava_Rao-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madhava-rao-runku-437662170/)
-[![Blog](https://img.shields.io/badge/pentestnotes.com-3fb950?style=for-the-badge&logo=rss&logoColor=black)](https://pentestnotes.com)
-[![Email](https://img.shields.io/badge/hire_me-madhav@pentestnotes.com-f78166?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhav@pentestnotes.com)
-
-</div>
-
----
-
-<div align="center">
-
-```bash
-# open for:
-penetration_testing_engagements && security_consulting && offensive_security_training
-```
-
-[→ pentestnotes.com](https://pentestnotes.com) · [→ get in touch](mailto:madhav@pentestnotes.com)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Madhav-Sai&style=flat-square&color=3fb950&label=profile+views)
-
-</div>
+**Hack The Box:** Season 9 global rank #72. Dante Pro Lab completed, 27/27 flags.
